@@ -19,6 +19,9 @@
     "web-vitals": "^2.1.4",
     "yeoman-generator": "^2.0.5"
   },
+  "overrides": {
+    "ansi-html": "0.0.9"
+  },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
